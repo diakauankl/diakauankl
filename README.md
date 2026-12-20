@@ -19,7 +19,7 @@
 - 💻 Interested in Full Stack Development.
 - 🌱 Constantly learning and improving my skills.
 - 🚀 Building web applications and REST APIs.
-- 🎯 Focused on creating useful and scalable solutions.
+- 🎯 Focused on creating useful and Efficient solutions.
 
 ## 🛠️ Tech Stack
 
